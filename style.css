@@ -1,0 +1,104 @@
+body {
+    background-color: aqua;
+    font: 1em sans-serif;
+    text-transform: capitalize;
+    /* display: flex; */
+    /* align-items: center; */
+    font-weight: bold;
+    /* justify-content: center; */
+/* display: none;     */
+
+}
+
+.form-login {
+    width: 300px;
+    margin:200px;
+    padding: 20px;
+    background: white;
+    border: 1px solid;
+
+    border-radius: 8px;
+    box-shadow: 0 0 20px darkorange;
+}
+
+.form-login p{
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+
+
+input[ type="submit"
+
+] {
+    background: #7777;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.form-login p {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#nameEmail {
+    width: 100%;
+    display: flex;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+#password {
+    width: 100%;
+    display: flex;
+    padding: 5px;
+
+    border: 1px solid black;
+    border-radius: 5px;
+
+}
+input:focus[ type="submit"
+] {
+background: goldenrod;
+border: 1px solid green;
+}
+#nameEmail:focus{
+    background: goldenrod;
+    border: 1px solid green;
+    
+}
+#password:focus{
+    background: goldenrod;
+    border: 1px solid green;
+    
+}
+input[type="submit"]{
+    padding: 5px;
+    margin: 5px;
+    width: 100%;
+    background: rgb(7, 233, 63);
+    border-radius: 10px;
+}
+.checkbox{
+    display: flex;
+    margin: 3px;
+    padding:auto;
+
+}
+.checkbox input{
+    padding: 5px;
+    margin: 5px;
+}
+    
+
+.checkbox a{
+    padding-left: 50px;
+}
+.checkbox a:link{
+    color: brown;
+}
+.checkbox a:visited{
+    color: chartreuse;
+}
